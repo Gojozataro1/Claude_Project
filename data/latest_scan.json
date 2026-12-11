@@ -1,7 +1,7 @@
 {
-  "scan_timestamp": "2026-12-09T23:07:36.337570+00:00",
-  "hostname": "iad20-fj918-23153d9c-48db-43c6-b837-cd2c76a7b7a1-26054F252EB7.local",
-  "macos_version": "26.7.2",
+  "scan_timestamp": "2026-12-11T01:10:20.936148+00:00",
+  "hostname": "iad20-gt1021-2f5ecab6-3adf-482c-844e-d5437c809545-32A39D42E7E7.local",
+  "macos_version": "26.7.3",
   "cpu_memory": {},
   "disk_storage": {
     "partitions": [
@@ -11,7 +11,7 @@
         "fstype": "apfs",
         "total_gb": 343.07,
         "used_gb": 12.64,
-        "free_gb": 102.75,
+        "free_gb": 102.51,
         "percent": 11.0
       },
       {
@@ -20,7 +20,7 @@
         "fstype": "apfs",
         "total_gb": 343.07,
         "used_gb": 0.0,
-        "free_gb": 102.75,
+        "free_gb": 102.51,
         "percent": 0.0
       },
       {
@@ -28,8 +28,8 @@
         "device": "/dev/disk2s2",
         "fstype": "apfs",
         "total_gb": 343.07,
-        "used_gb": 7.58,
-        "free_gb": 102.75,
+        "used_gb": 7.61,
+        "free_gb": 102.51,
         "percent": 6.9
       },
       {
@@ -38,7 +38,7 @@
         "fstype": "apfs",
         "total_gb": 343.07,
         "used_gb": 0.04,
-        "free_gb": 102.75,
+        "free_gb": 102.51,
         "percent": 0.0
       },
       {
@@ -73,9 +73,9 @@
         "device": "/dev/disk2s5",
         "fstype": "apfs",
         "total_gb": 343.07,
-        "used_gb": 218.66,
-        "free_gb": 102.75,
-        "percent": 68.0
+        "used_gb": 218.87,
+        "free_gb": 102.51,
+        "percent": 68.1
       },
       {
         "mountpoint": "/System/Library/AssetsV2/com_apple_MobileAsset_UAF_Siri_Understanding/purpose_auto/c10eb90af2d4996616c3cd0f6bac0833eb4925fa.asset/.AssetData",
@@ -97,7 +97,7 @@
       }
     ],
     "large_files": [],
-    "cache_size_gb": 0.46,
+    "cache_size_gb": 0.47,
     "cache_top_dirs": [
       {
         "name": "bazel",
@@ -113,11 +113,11 @@
       },
       {
         "name": "Homebrew",
-        "size_mb": 54.9
+        "size_mb": 55.3
       },
       {
         "name": "com.apple.helpd",
-        "size_mb": 39.6
+        "size_mb": 40.4
       }
     ],
     "trash_size_mb": 0.0,
