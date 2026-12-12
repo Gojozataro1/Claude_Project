@@ -1,6 +1,6 @@
 {
-  "scan_timestamp": "2026-12-12T01:13:10.223443+00:00",
-  "hostname": "iad20-eo1205-7f2e87bf-4c17-4d59-9464-32ab4436e8bf-321887ADF7B0.local",
+  "scan_timestamp": "2026-12-12T23:44:04.003190+00:00",
+  "hostname": "sjc22-be104-e37ced4c-8c17-4246-a88a-3414eafc3875-D2D4D34D9432.local",
   "macos_version": "26.7.3",
   "cpu_memory": {},
   "disk_storage": {
@@ -11,7 +11,7 @@
         "fstype": "apfs",
         "total_gb": 343.07,
         "used_gb": 12.64,
-        "free_gb": 102.52,
+        "free_gb": 102.48,
         "percent": 11.0
       },
       {
@@ -20,7 +20,7 @@
         "fstype": "apfs",
         "total_gb": 343.07,
         "used_gb": 0.0,
-        "free_gb": 102.52,
+        "free_gb": 102.48,
         "percent": 0.0
       },
       {
@@ -29,7 +29,7 @@
         "fstype": "apfs",
         "total_gb": 343.07,
         "used_gb": 7.61,
-        "free_gb": 102.52,
+        "free_gb": 102.48,
         "percent": 6.9
       },
       {
@@ -38,7 +38,7 @@
         "fstype": "apfs",
         "total_gb": 343.07,
         "used_gb": 0.04,
-        "free_gb": 102.52,
+        "free_gb": 102.48,
         "percent": 0.0
       },
       {
@@ -73,8 +73,8 @@
         "device": "/dev/disk2s5",
         "fstype": "apfs",
         "total_gb": 343.07,
-        "used_gb": 218.87,
-        "free_gb": 102.52,
+        "used_gb": 218.9,
+        "free_gb": 102.48,
         "percent": 68.1
       },
       {
@@ -194,13 +194,6 @@
       {
         "pid": 91,
         "name": "mediaremoted",
-        "cpu_percent": 0,
-        "memory_percent": 0,
-        "status": "sleeping"
-      },
-      {
-        "pid": 92,
-        "name": "XProtect",
         "cpu_percent": 0,
         "memory_percent": 0,
         "status": "sleeping"
@@ -348,6 +341,13 @@
       {
         "pid": 124,
         "name": "contextstored",
+        "cpu_percent": 0,
+        "memory_percent": 0,
+        "status": "sleeping"
+      },
+      {
+        "pid": 125,
+        "name": "xprotectd",
         "cpu_percent": 0,
         "memory_percent": 0,
         "status": "sleeping"
