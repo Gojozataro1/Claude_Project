@@ -1,6 +1,6 @@
 {
-  "scan_timestamp": "2026-12-11T01:10:20.936148+00:00",
-  "hostname": "iad20-gt1021-2f5ecab6-3adf-482c-844e-d5437c809545-32A39D42E7E7.local",
+  "scan_timestamp": "2026-12-12T01:13:10.223443+00:00",
+  "hostname": "iad20-eo1205-7f2e87bf-4c17-4d59-9464-32ab4436e8bf-321887ADF7B0.local",
   "macos_version": "26.7.3",
   "cpu_memory": {},
   "disk_storage": {
@@ -11,7 +11,7 @@
         "fstype": "apfs",
         "total_gb": 343.07,
         "used_gb": 12.64,
-        "free_gb": 102.51,
+        "free_gb": 102.52,
         "percent": 11.0
       },
       {
@@ -20,7 +20,7 @@
         "fstype": "apfs",
         "total_gb": 343.07,
         "used_gb": 0.0,
-        "free_gb": 102.51,
+        "free_gb": 102.52,
         "percent": 0.0
       },
       {
@@ -29,7 +29,7 @@
         "fstype": "apfs",
         "total_gb": 343.07,
         "used_gb": 7.61,
-        "free_gb": 102.51,
+        "free_gb": 102.52,
         "percent": 6.9
       },
       {
@@ -38,7 +38,7 @@
         "fstype": "apfs",
         "total_gb": 343.07,
         "used_gb": 0.04,
-        "free_gb": 102.51,
+        "free_gb": 102.52,
         "percent": 0.0
       },
       {
@@ -74,7 +74,7 @@
         "fstype": "apfs",
         "total_gb": 343.07,
         "used_gb": 218.87,
-        "free_gb": 102.51,
+        "free_gb": 102.52,
         "percent": 68.1
       },
       {
